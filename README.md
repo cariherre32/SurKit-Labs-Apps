@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="SurKit Labs" width="96" />
+  <img src="1797896848859.jpg" alt="SurKit Labs" width="96" />
 </p>
 
 <h1 align="center">SurKit Labs — Official Releases</h1>
